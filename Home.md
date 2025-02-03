@@ -10,12 +10,12 @@ Don't forget to [be safe](https://github.com/MRRP-lab/equipment-info/blob/main/s
 
 # Robots
 
-- Ground-based differential drive mobile robot: [iRobot Create 3s](Create 3s)
+- Ground-based differential drive mobile robot: [iRobot Create 3s](Create3s)
 - Robot arms: [Universal Robots UR3e](UR3e)
 - Aerial quadcopters: [CrazyFlies 2.1+](CrazyFlies)
 
 # Prototyping Equipment
 
-- [Prusa 3d Printers](3D Printing)
+- [Prusa 3d Printers](3DPrinting)
 
 
